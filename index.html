@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FridgeFeast - Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">FridgeFeast 🍳</div>
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#">Saved Recipes (0)</a>
+        </nav>
+    </header>
+
+    <section class="search-section">
+        <h1>What's in your fridge?</h1>
+        <p>Enter the ingredients you have, and we'll find the perfect recipe!</p>
+
+        <div class="input-container">
+            <input type="text" id="ingredient-input" placeholder="e.g., Tomato, Cheese, Bread...">
+            <button id="add-btn">Add</button>
+        </div>
+
+        <div class="tags-container" id="tags-wrapper">
+            <span class="tag">Tomato <button class="remove-tag">×</button></span>
+            <span class="tag">Cheese <button class="remove-tag">×</button></span>
+        </div>
+        
+        <div class="veg-toggle-container" style="margin-bottom: 20px; display: flex; justify-content: center; align-items: center; gap: 8px;">
+            <input type="checkbox" id="veg-checkbox" style="width: 18px; height: 18px; cursor: pointer;">
+            <label for="veg-checkbox" style="font-weight: 600; color: #2ECC71; cursor: pointer; user-select: none;">🌱 Veg Only</label>
+        </div>
+
+        <button id="search-recipes-btn" class="primary-btn">Find Recipes ✨</button>
+    </section>
+
+    <main class="recipes-container">
+        <h2>Suggested Recipes</h2>
+        
+        <div class="recipe-grid">
+            <div class="recipe-card">
+                <div class="card-img-placeholder">[ Recipe Image ]</div>
+                <div class="card-content">
+                    <span class="match-badge">2/3 Ingredients Matched</span>
+                    <h3>Cheesy Tomato Toast</h3>
+                    <p class="cooking-time">Ready in 15 mins</p>
+                    <button class="view-btn">View Recipe</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

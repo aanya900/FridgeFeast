@@ -1,0 +1,239 @@
+/* 1. RESET & BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #F9FAFB;
+    color: #2D3748;
+}
+
+/* 2. HEADER SECTION */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #FF6B6B;
+    cursor: pointer;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #718096;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #FF6B6B;
+}
+
+/* 3. HERO & SEARCH SECTION */
+.search-section {
+    max-width: 650px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.search-section h1 {
+    font-size: 36px;
+    color: #1A202C;
+    margin-bottom: 12px;
+}
+
+.search-section p {
+    color: #718096;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Input Container */
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#ingredient-input {
+    flex: 1;
+    padding: 15px 20px;
+    border: 2px solid #E2E8F0;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#ingredient-input:focus {
+    border-color: #FF6B6B;
+}
+
+#add-btn {
+    background-color: #FF6B6B;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#add-btn:hover {
+    background-color: #E55B5B;
+}
+
+/* Tags Style */
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 30px;
+    min-height: 35px; /* Khali hone par bhi jagah bani rahe */
+}
+
+.tag {
+    background-color: #EDF2F7;
+    color: #4A5568;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.remove-tag {
+    border: none;
+    background: none;
+    color: #A0AEC0;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.remove-tag:hover {
+    color: #E53E3E;
+}
+
+/* Find Recipes Button */
+.primary-btn {
+    background-color: #2ECC71;
+    color: white;
+    border: none;
+    padding: 15px 45px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(46, 204, 113, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(46, 204, 113, 0.3);
+}
+
+/* 4. RECIPE GRID SECTION */
+.recipes-container {
+    max-width: 1200px;
+    margin: 0 auto 80px auto;
+    padding: 0 20px;
+}
+
+.recipes-container h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #2D3748;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Recipe Card Styling */
+.recipe-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-placeholder {
+    height: 200px;
+    background-color: #E2E8F0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #718096;
+    font-weight: 500;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.match-badge {
+    background-color: #EBF8FF;
+    color: #2B6CB0;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    color: #2D3748;
+    margin-bottom: 8px;
+}
+
+.cooking-time {
+    color: #A0AEC0;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.view-btn {
+    width: 100%;
+    background-color: #FF6B6B;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.view-btn:hover {
+    background-color: #E55B5B;
+}
